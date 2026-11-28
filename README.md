@@ -7,6 +7,7 @@
 - Django 6.1
 - PostgreSQL
 - Docker
+- pytest
 
 ## Как запустить
 1. Клонировать репозиторий:
