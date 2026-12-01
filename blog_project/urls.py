@@ -16,7 +16,7 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from blog.views import home, post_list, add_post
+from blog.views import home, post_list, add_post,delate_post
 from django.conf import settings
 from django.conf.urls.static import static
 
@@ -25,6 +25,7 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('posts/', post_list),
     path('add/', add_post),
+    path('delete_post/<int:post_id>/', delete_post),
 ]
 
 if settings.DEBUG:
