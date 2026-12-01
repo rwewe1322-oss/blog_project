@@ -23,3 +23,5 @@ urlpatterns = [
     path('posts/',post_list),
     path('add_post/',add_post),
 ]
+if settings.DEBUG:
+    urlpatterns += static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)
