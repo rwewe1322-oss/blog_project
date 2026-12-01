@@ -16,14 +16,16 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from blog.views import home,post_list,add_post
+from blog.views import home, post_list, add_post
 from django.conf import settings
 from django.conf.urls.static import static
+
 urlpatterns = [
-    path('',home),
+    path('', home),
     path('admin/', admin.site.urls),
-    path('posts/',post_list),
-    path('add_post/',add_post),
+    path('posts/', post_list),
+    path('add/', add_post),
 ]
+
 if settings.DEBUG:
     urlpatterns += static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)
