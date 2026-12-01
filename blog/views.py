@@ -24,3 +24,7 @@ def add_post(request):
     return render(request,'add_post.html',{'form':form})
 def home(request):
     return render(request,'home.html')
+def delete_post(request, post_id):
+    post = Post.objects.get(id=post_id)
+    post.delete()
+    return redirect('/posts/')
