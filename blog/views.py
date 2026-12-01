@@ -5,11 +5,7 @@ from django.http import HttpResponse
 # Create your views here.
 def post_list(request):
     all_p = Post.objects.all()
-    res = '<ul>'
-    for i in all_p:
-        res += f'<li><h3>{i.title}</h3><p>{i.content}</p></li>' 
-    res += '</ul>'
-    return HttpResponse(res)
+    return render(request, 'post_list.html', {'posts': all_p})
 def add_post(request):
     if request.method == 'POST':
         form = PostForm(request.POST)
