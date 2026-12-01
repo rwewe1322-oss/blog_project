@@ -1,2 +1,6 @@
-Django
+Django>=5.0
+gunicorn
 psycopg2-binary
+pytest
+pytest-django
+python-dotenv
