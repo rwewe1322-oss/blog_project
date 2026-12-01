@@ -7,7 +7,7 @@ def post_list(request):
     all_p = Post.objects.all()
     res = '<ul>'
     for i in all_p:
-        res += f'<li>{i}</li>'
+        res += f'<li><h3>{i.title}</h3><p>{i.content}</p></li>' 
     res += '</ul>'
     return HttpResponse(res)
 def add_post(request):
